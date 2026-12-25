@@ -35,7 +35,7 @@
       "hero.greeting": "Hello, I'm",
       "hero.name": "Ahmed Ali",
       "hero.typed": "Front-End Developer (Angular), Junior Full-Stack Developer, WordPress & WooCommerce Developer, REST API Integration",
-      "hero.description": "Front-end focused developer with close to one year of production experience. I build Angular admin dashboards, integrate REST APIs, and develop WordPress–ERP integrations with clean, scalable code.",
+      "hero.description": "Front-end focused developer with 2 years of production experience. I build Angular admin dashboards, integrate REST APIs, and develop WordPress–ERP integrations with clean, scalable code.",
       "hero.viewProjects": "View Projects",
       "hero.downloadCV": "Download CV",
       "hero.scroll": "Scroll",
@@ -59,7 +59,7 @@
       "about.bio1": "I’m a Front-End Developer specialized in Angular. I build responsive, high-performance web applications with clean UI and smooth user experience.",
       "about.bio2": "I also have experience integrating APIs and working with Laravel & WordPress when needed.",
       "about.detail.experience": "Experience",
-      "about.detail.experienceValue": "1+ Years",
+      "about.detail.experienceValue": "2+ Years",
       "about.detail.degree": "Degree",
       "about.detail.degreeValue": "Bachelor of Computer & Information",
       "about.detail.based": "Based In",
@@ -81,7 +81,7 @@
       // Resume
       "resume.subtitle": "Resume",
       "resume.title": "Resume",
-      "resume.intro": "Front-end focused developer with close to one year of production experience building Angular admin dashboards, integrating REST APIs, and developing WordPress & WooCommerce integrations with external ERP systems.",
+      "resume.intro": "Front-end focused developer with 2 years of production experience building Angular admin dashboards, integrating REST APIs, and developing WordPress & WooCommerce integrations with external ERP systems.",
 
       "resume.exp.badge": "Experience",
       "resume.exp.heading": "Professional Journey",
@@ -234,7 +234,7 @@
       "hero.greeting": "مرحباً، أنا",
       "hero.name": "أحمد علي",
       "hero.typed": "مطور واجهات أمامية (Angular), مطور Full-Stack مبتدئ, مطور ووردبريس و WooCommerce, دمج REST API",
-      "hero.description": "مطور واجهات أمامية بخبرة عملية تقارب العام في بيئة إنتاجية. أقوم ببناء لوحات تحكم Angular، ودمج REST APIs، وتطوير تكاملات ووردبريس مع أنظمة ERP بأكواد نظيفة وقابلة للتوسع.",
+      "hero.description": "مطور واجهات أمامية بخبرة عملية سنتين في بيئة إنتاجية. أقوم ببناء لوحات تحكم Angular، ودمج REST APIs، وتطوير تكاملات ووردبريس مع أنظمة ERP بأكواد نظيفة وقابلة للتوسع.",
       "hero.viewProjects": "عرض المشاريع",
       "hero.downloadCV": "تحميل السيرة الذاتية",
       "hero.scroll": "مرر للأسفل",
@@ -258,7 +258,7 @@
       "about.bio1": "أنا مطور واجهات أمامية متخصص في Angular. أبني تطبيقات ويب متجاوبة وعالية الأداء بواجهة نظيفة وتجربة استخدام سلسة.",
       "about.bio2": "لدي أيضاً خبرة في دمج الـ APIs والعمل مع Laravel وووردبريس عند الحاجة.",
       "about.detail.experience": "الخبرة",
-      "about.detail.experienceValue": "أكثر من سنة",
+      "about.detail.experienceValue": "سنتين",
       "about.detail.degree": "المؤهل",
       "about.detail.degreeValue": "بكالوريوس حاسبات ومعلومات",
       "about.detail.based": "المقر",
@@ -280,7 +280,7 @@
       // Resume
       "resume.subtitle": "السيرة الذاتية",
       "resume.title": "السيرة الذاتية",
-      "resume.intro": "مطور واجهات أمامية بخبرة عملية تقارب العام في بناء لوحات تحكم Angular، ودمج REST APIs، وتطوير تكاملات ووردبريس و WooCommerce مع أنظمة ERP خارجية.",
+      "resume.intro": "مطور واجهات أمامية بخبرة عملية سنتين في بناء لوحات تحكم Angular، ودمج REST APIs، وتطوير تكاملات ووردبريس و WooCommerce مع أنظمة ERP خارجية.",
 
       "resume.exp.badge": "الخبرة العملية",
       "resume.exp.heading": "المسار المهني",
