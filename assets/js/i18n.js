@@ -48,7 +48,7 @@
       "about.subtitle": "About Me",
       "about.title": "About Me",
       "about.intro": "Front-end developer with hands-on experience building Angular dashboards, integrating REST APIs, and customizing WordPress solutions. I focus on clean code, performance, and creating smooth user experiences that solve real business problems.",
-      "about.profile.name": "Ahmed AYF",
+      "about.profile.name": "Ahmed Ali",
       "about.profile.role": "Front-End Developer (Angular)",
       "about.stat.projects": "Projects",
       "about.stat.years": "Years",
