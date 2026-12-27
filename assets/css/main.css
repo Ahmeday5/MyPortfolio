@@ -3077,6 +3077,13 @@ section,
   opacity: 1;
 }
 
+/* Touch devices have no hover: keep the overlay (title, category, actions) visible at rest. */
+@media (hover: none) {
+  .portfolio .portfolio-card .portfolio-image-container .portfolio-overlay {
+    opacity: 1;
+  }
+}
+
 .portfolio .portfolio-bottom {
   margin-top: 60px;
   padding-top: 40px;
