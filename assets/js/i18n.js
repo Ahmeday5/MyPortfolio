@@ -189,6 +189,10 @@
       "portfolio.p10.title": "Responsive Landing Page",
       "portfolio.p11.title": "CRM System",
       "portfolio.p12.title": "Installment System",
+      "portfolio.p13.title": "Halden - Angular storefront and admin dashboard",
+      "portfolio.p13.desc": "A customer storefront and an admin dashboard in one Angular app, on live DummyJSON product data. Search, category filters, pagination and product pages, plus a catalogue dashboard with charts.",
+      "portfolio.p13.repoTitle": "Source code on GitHub",
+      "portfolio.p13.liveTitle": "Open the live demo",
 
       // Contact
       "contact.subtitle": "Contact",
@@ -388,6 +392,10 @@
       "portfolio.p10.title": "صفحة هبوط متجاوبة",
       "portfolio.p11.title": "نظام CRM",
       "portfolio.p12.title": "نظام الأقساط",
+      "portfolio.p13.title": "Halden - متجر إلكتروني ولوحة تحكم Angular",
+      "portfolio.p13.desc": "متجر للعملاء ولوحة تحكم إدارية في تطبيق Angular واحد، يعمل على بيانات منتجات DummyJSON الحية. بحث وفلترة أقسام وترقيم صفحات وصفحات منتج، مع لوحة تحكم بإحصائيات ورسوم بيانية.",
+      "portfolio.p13.repoTitle": "الكود المصدري على GitHub",
+      "portfolio.p13.liveTitle": "فتح النسخة التجريبية",
 
       // Contact
       "contact.subtitle": "تواصل",
