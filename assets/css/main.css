@@ -2948,8 +2948,10 @@ section,
   bottom: 0;
   background: linear-gradient(
     to bottom,
-    transparent 0%,
-    rgba(0, 0, 0, 0.8) 100%
+    rgba(0, 0, 0, 0.68) 0%,
+    rgba(0, 0, 0, 0.58) 35%,
+    rgba(0, 0, 0, 0.16) 65%,
+    rgba(0, 0, 0, 0.85) 100%
   );
   opacity: 0;
   transition: opacity 0.3s ease;
